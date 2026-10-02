@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://laiacoronas.github.io/sitemap.xml

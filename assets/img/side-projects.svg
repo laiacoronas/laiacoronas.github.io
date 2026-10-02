@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+<rect width="1200" height="750" fill="#edf0ed"/>
+<circle cx="955" cy="146" r="230" fill="#58655d" opacity=".12"/><circle cx="210" cy="620" r="270" fill="#58655d" opacity=".08"/>
+<g fill="none" stroke="#58655d" stroke-width="4" opacity=".85">
+<path d="M170 390 C290 185 465 590 590 350 S870 205 1010 410"/>
+<path d="M170 470 C300 320 420 520 565 430 S820 295 1010 500" opacity=".35"/>
+</g>
+<g fill="#58655d"><circle cx="170" cy="390" r="12"/><circle cx="590" cy="350" r="12"/><circle cx="1010" cy="410" r="12"/></g>
+<text x="78" y="102" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#58655d" letter-spacing="4">SIDE PROJECTS</text>
+<text x="78" y="665" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#171918">BUILD → BREAK → LEARN</text>
+</svg>

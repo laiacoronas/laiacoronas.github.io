@@ -1,8 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://laiacoronas.github.io/</loc></url>
   <url><loc>https://laiacoronas.github.io/research/</loc></url>
   <url><loc>https://laiacoronas.github.io/builds/</loc></url>
+  <url><loc>https://laiacoronas.github.io/research/precision-oncology/</loc></url>
+  <url><loc>https://laiacoronas.github.io/research/dementia-nlp/</loc></url>
+  <url><loc>https://laiacoronas.github.io/research/quantum-proteins/</loc></url>
+  <url><loc>https://laiacoronas.github.io/research/hemodynamics/</loc></url>
+  <url><loc>https://laiacoronas.github.io/builds/steamclave/</loc></url>
+  <url><loc>https://laiacoronas.github.io/builds/feeding-test-rig/</loc></url>
   <url><loc>https://laiacoronas.github.io/publications/</loc></url>
   <url><loc>https://laiacoronas.github.io/experience/</loc></url>
   <url><loc>https://laiacoronas.github.io/about/</loc></url>

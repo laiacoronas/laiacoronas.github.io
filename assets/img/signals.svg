@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#315459" fill="none"/></pattern>
+<pattern id="beat" width="160" height="400" patternUnits="userSpaceOnUse"><g fill="none" stroke-width="4"><path d="M0 142h25q12-18 25 0h10l8 14 10-93 12 124 9-45h10q17-34 36 0h15" stroke="#9ef1d4"/><path d="M0 295Q64 313 84 249T126 244Q134 270 144 263L160 295" stroke="#efb96f"/></g></pattern></defs>
+<rect width="640" height="400" fill="#12343a"/><rect width="640" height="400" fill="url(#grid)"/><rect width="640" height="400" fill="url(#beat)"/></svg>

@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quantum Molecular Modeling for Proteins — Laia Coronas Sala</title>
-<meta name="description" content="Fragmentation, resource estimation and reusable molecular datasets">
+<title>Quantum Protein Simulation — Laia Coronas Sala</title>
+<meta name="description" content="What can individual amino acids tell us about the energy of a whole protein?">
 <link rel="canonical" href="https://laiacoronas.github.io/research/quantum-proteins/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Quantum Molecular Modeling for Proteins — Laia Coronas Sala">
-<meta property="og:description" content="Fragmentation, resource estimation and reusable molecular datasets">
+<meta property="og:title" content="Quantum Protein Simulation — Laia Coronas Sala">
+<meta property="og:description" content="What can individual amino acids tell us about the energy of a whole protein?">
 <meta property="og:url" content="https://laiacoronas.github.io/research/quantum-proteins/">
 <meta property="og:image" content="https://laiacoronas.github.io/assets/img/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/img/favicon.svg">
 <link rel="stylesheet" href="/assets/css/style.css">
 <script defer src="/assets/js/site.js"></script>
+<script defer src="/assets/js/molecule.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,44 +37,63 @@
 <main class="site-shell" id="main">
 <div class="detail-hero">
 <div>
-<div class="eyebrow">2023–2025 · Lighthouse Disruptive Innovation Group</div>
-<h1>Quantum Molecular Modeling for Proteins</h1>
-<p class="lead">Fragmentation, resource estimation and reusable molecular datasets</p>
-<div class="tags"><span>Computational Biology</span><span>Quantum</span><span>AI/ML</span></div></div><a href="/assets/img/glycine.png"><img class="detail-image" src="/assets/img/glycine.png" alt="Molecular structure of glycine"></a>
+<div class="eyebrow">2025 · Lighthouse Disruptive Innovation Group</div>
+<h1>Quantum Protein Simulation</h1>
+<p class="lead">What can individual amino acids tell us about the energy of a whole protein?</p>
+<div class="tags"><span>Computational Biology</span><span>Quantum</span><span>AI/ML</span></div></div><figure class="molecule">
+<canvas width="960" height="680" role="img" aria-label="Three-dimensional model of tryptophan, one amino acid found in proteins" hidden></canvas>
+<img src="/assets/img/qmprot.svg" alt="Tryptophan molecule">
+<figcaption><strong>Tryptophan</strong><label hidden>Rotate <input type="range" min="-180" max="180" value="0" aria-label="Rotate tryptophan in degrees"></label></figcaption>
+</figure>
 </div>
 <div class="detail-layout">
-<div class="detail-main">
+<div class="detail-main quantum">
 <section>
-<h2 class="section-kicker">Overview</h2>
-<p>Developed a fragmentation-based strategy for scaling quantum molecular calculations toward larger biomolecules and released QMProt, a reusable dataset of quantum properties for protein fragments.</p></section>
+<h2 class="section-kicker">Why we started</h2>
+<p>Take tryptophan, the amino acid shown above. It can appear many times in a single protein. If we already know how to simulate one copy, how much of that work can we reuse?</p>
+<p>At Lighthouse, Parfait Atchade-Adelomou and I were looking for a way to study larger molecules on quantum computers. As a molecule grows, describing the interactions between its electrons becomes expensive. We wanted to know when splitting the calculation into smaller pieces would help.</p>
+</section>
 <section>
-<h2 class="section-kicker">Clinical / scientific problem</h2>
-<p>Direct quantum simulation of biologically relevant molecules rapidly becomes computationally intractable on current hardware.</p></section>
+<h2 class="section-kicker">Research question</h2>
+<blockquote>Can we reconstruct the energy of a protein from its fragments and predict how many qubits and gates we would need?</blockquote>
+</section>
 <section>
-<h2 class="section-kicker">Research question</h2><blockquote>Can protein-level quantum properties be approximated through chemically informed fragmentation and reassembly while preserving useful accuracy and reducing computational requirements?</blockquote></section>
+<h2 class="section-kicker">How we approached it</h2>
+<p>We started with the bonds that connect amino acids. In the example below, two cuts separate a short peptide into glycine, serine and glutamic acid.</p>
+<figure><a href="/assets/img/qmprot-peptide.png"><img src="/assets/img/qmprot-peptide.png" alt="Red dashed lines mark where a peptide splits into glycine, serine and glutamic acid."></a>
+<figcaption><a href="https://doi.org/10.3390/electronics14142825">Fig. 2 · Coronas Sala &amp; Atchade-Adelomou (2025)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure>
+<p>There’s a catch. Cutting a bond changes the chemistry at each end. We capped the exposed ends to calculate the ground-state energy of each fragment, then corrected for those caps when adding the energies back together.</p>
+<p>To make the calculations reusable, we collected molecular structures, Hamiltonians and reference energies in QMProt. We also compared our estimates of the number of Toffoli gates against PennyLane’s resource estimates for individual fragments.</p>
+</section>
 <section>
-<h2 class="section-kicker">Approach</h2>
-<ol class="approach-list">
-<li>Represented proteins as reusable molecular fragments aligned with amino-acid structure.</li>
-<li>Computed and organized quantum-mechanical and physicochemical properties for reusable molecular components.</li>
-<li>Evaluated fragmentation and reassembly strategies against whole-molecule calculations on tractable peptide systems.</li>
-<li>Modeled computational-resource scaling for larger biologically relevant systems.</li></ol></section>
-<section>
-<h2 class="section-kicker">Key findings</h2>
-<p>My 2024 thesis explored ways to reduce qubit requirements. Our subsequent work led to QMProt, a dataset spanning 45 molecular structures, and two peer-reviewed papers in 2025.</p></section>
-<section>
-<h2 class="section-kicker">My contribution</h2>
-<p>Computational research, dataset construction, modeling, validation, code, figures and manuscript preparation.</p></section>
-<figure><a href="/assets/img/energies.png"><img src="/assets/img/energies.png" alt="Random forest predictions of atomization energy. Biomedical Sciences thesis, Fig. 11."></a>
-<figcaption>Random forest predictions of atomization energy. Biomedical Sciences thesis, Fig. 11.</figcaption></figure></div>
-<aside>
-<div class="sticky-card">
-<h2 class="section-kicker">Related links</h2><a href="https://doi.org/10.3390/electronics14142825">QMProt paper</a>
-<a href="https://doi.org/10.3390/electronics14132601">Large-protein paper</a>
-<a href="https://arxiv.org/abs/2501.03766">Fragmentation preprint</a>
-<a href="https://github.com/laiacoronas/protein_fragmentation">Code</a>
-<a href="/assets/docs/quantum.pdf">Read thesis</a>
-<a href="/assets/docs/quantum.pdf" download>Download PDF</a>
+<h2 class="section-kicker">What we found</h2>
+<p>In our models, qubit requirements grew roughly linearly with electron count, while the number of Hamiltonian coefficients grew exponentially. That distinction matters when deciding whether a simulation is feasible. Counting qubits alone misses the cost of carrying out the operations.</p>
+<p>We extended the analysis to glucagon, a peptide with 29 amino acids and 1,852 electrons. These are resource estimates for a proposed simulation.</p>
+<figure><a href="/assets/img/qmprot-resources.png"><img src="/assets/img/qmprot-resources.png" alt="Resource estimates by electron count, showing exponential growth in coefficients and a linear model for qubits."></a>
+<figcaption><a href="https://doi.org/10.3390/electronics14132601">Fig. 3 · Atchade-Adelomou &amp; Coronas Sala (2025)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure>
+</section>
+<section id="papers"><h2>Two papers from this work</h2>
+<article id="dataset">
+<h3><a href="https://doi.org/10.3390/electronics14142825">QMProt: A Comprehensive Dataset of Quantum Properties for Proteins</a></h3>
+<p class="citation">Laia Coronas Sala &amp; Parfait Atchade-Adelomou · Electronics 14(14), 2825</p>
+<p>Our dataset covers 20 standard amino acids and 25 additional molecules and fragments. Each of the 45 files pairs a molecular structure with quantum properties that researchers can use directly in PennyLane.</p>
+<figure><a href="/assets/img/qmprot-structure.png"><img src="/assets/img/qmprot-structure.png" alt="QMProt file structure with 20 amino acids, 25 other molecules and their molecular and Hamiltonian attributes."></a>
+<figcaption><a href="https://doi.org/10.3390/electronics14142825">Fig. 4 · Coronas Sala &amp; Atchade-Adelomou (2025)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure><div class="cv-downloads"><a class="button" href="https://pennylane.ai/datasets/collection/qmprot">Explore QMProt on PennyLane</a><a class="button button-secondary" href="https://doi.org/10.3390/electronics14142825">Read article</a></div>
+</article>
+<article id="simulation">
+<h3><a href="https://doi.org/10.3390/electronics14132601">A Quantum Strategy for the Simulation of Large Proteins: From Fragmentation in Small Proteins to Scalability in Complex Systems</a></h3>
+<p class="citation">Parfait Atchade-Adelomou &amp; Laia Coronas Sala · Electronics 14(13), 2601</p>
+<p>We describe how to reconstruct molecular energies from capped fragments and estimate the computational resources needed as the system grows.</p>
+<div class="cv-downloads"><a class="button" href="https://doi.org/10.3390/electronics14132601">Read article</a><a class="button button-secondary" href="https://github.com/pifparfait/qmprot_strategy">Data &amp; code</a></div>
+</article></section>
+</div>
+<aside><div class="sticky-card">
+<h2 class="section-kicker">Research outputs</h2>
+<a href="https://pennylane.ai/datasets/collection/qmprot">QMProt on PennyLane</a>
+<a href="https://doi.org/10.3390/electronics14142825">Dataset paper</a>
+<a href="https://doi.org/10.3390/electronics14132601">Simulation paper</a>
+<a href="https://github.com/pifparfait/qmprot_strategy">Supporting code &amp; data</a>
+<a href="https://github.com/laiacoronas/protein_fragmentation">Fragmentation code</a>
 <hr><a href="/research/">← All research</a>
 </div></aside></div></main>
 <footer class="footer">

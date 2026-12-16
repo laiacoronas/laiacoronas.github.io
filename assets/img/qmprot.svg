@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Tryptophan from QMProt">
+<defs>
+<radialGradient id="C" cx=".34" cy=".27" r=".76"><stop stop-color="white"/><stop offset=".32" stop-color="#7382dd"/><stop offset=".95" stop-color="#161844"/></radialGradient>
+<radialGradient id="O" cx=".34" cy=".27" r=".76"><stop stop-color="white"/><stop offset=".32" stop-color="#ff8062"/><stop offset=".95" stop-color="#161844"/></radialGradient>
+<radialGradient id="N" cx=".34" cy=".27" r=".76"><stop stop-color="white"/><stop offset=".32" stop-color="#32d6cb"/><stop offset=".95" stop-color="#161844"/></radialGradient>
+<radialGradient id="H" cx=".34" cy=".27" r=".76"><stop stop-color="white"/><stop offset=".32" stop-color="#e5eaff"/><stop offset=".95" stop-color="#161844"/></radialGradient>
+</defs><rect width="800" height="500" fill="#101632"/>
+<path stroke="#a5b3da" stroke-width="7" d="M471.8 216.6L473.7 177.1"/>
+<circle cx="471.8" cy="216.6" r="15" fill="url(#H)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M492.5 122.0L473.7 177.1"/>
+<path stroke="#a5b3da" stroke-width="7" d="M381.9 329.7L333.8 302.2"/>
+<circle cx="492.5" cy="122.0" r="15" fill="url(#H)"/>
+<circle cx="381.9" cy="329.7" r="15" fill="url(#H)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M473.7 177.1L396.1 168.7"/>
+<path stroke="#a5b3da" stroke-width="7" d="M533.9 205.5L473.7 177.1"/>
+<path stroke="#a5b3da" stroke-width="7" d="M625.0 161.1L609.1 212.5"/>
+<path stroke="#a5b3da" stroke-width="7" d="M262.3 402.0L266.0 343.0"/>
+<circle cx="473.7" cy="177.1" r="27" fill="url(#C)"/>
+<circle cx="625.0" cy="161.1" r="15" fill="url(#H)"/>
+<circle cx="262.3" cy="402.0" r="15" fill="url(#H)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M266.0 343.0L333.8 302.2"/>
+<path stroke="#a5b3da" stroke-width="7" d="M333.8 302.2L338.1 225.7"/>
+<circle cx="333.8" cy="302.2" r="27" fill="url(#C)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M203.3 308.9L266.0 343.0"/>
+<path stroke="#a5b3da" stroke-width="7" d="M533.9 205.5L609.1 212.5"/>
+<path stroke="#a5b3da" stroke-width="7" d="M648.8 225.7L609.1 212.5"/>
+<circle cx="266.0" cy="343.0" r="27" fill="url(#C)"/>
+<circle cx="609.1" cy="212.5" r="27" fill="url(#N)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M338.1 225.7L396.1 168.7"/>
+<path stroke="#a5b3da" stroke-width="7" d="M366.9 103.7L396.1 168.7"/>
+<path stroke="#a5b3da" stroke-width="7" d="M274.4 192.9L338.1 225.7"/>
+<circle cx="396.1" cy="168.7" r="27" fill="url(#C)"/>
+<circle cx="338.1" cy="225.7" r="27" fill="url(#C)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M151.2 341.6L203.3 308.9"/>
+<path stroke="#a5b3da" stroke-width="7" d="M203.3 308.9L206.3 233.0"/>
+<path stroke="#a5b3da" stroke-width="7" d="M513.8 283.9L533.9 205.5"/>
+<path stroke="#a5b3da" stroke-width="7" d="M538.4 165.4L533.9 205.5"/>
+<path stroke="#a5b3da" stroke-width="7" d="M513.8 283.9L533.9 344.6"/>
+<circle cx="203.3" cy="308.9" r="27" fill="url(#C)"/>
+<circle cx="533.9" cy="205.5" r="27" fill="url(#C)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M366.9 103.7L293.6 118.9"/>
+<path stroke="#a5b3da" stroke-width="7" d="M391.8 48.0L366.9 103.7"/>
+<circle cx="533.9" cy="344.6" r="27" fill="url(#O)"/>
+<circle cx="648.8" cy="225.7" r="15" fill="url(#H)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M206.3 233.0L274.4 192.9"/>
+<path stroke="#a5b3da" stroke-width="7" d="M274.4 192.9L293.6 118.9"/>
+<circle cx="151.2" cy="341.6" r="15" fill="url(#H)"/>
+<circle cx="366.9" cy="103.7" r="27" fill="url(#C)"/>
+<circle cx="274.4" cy="192.9" r="27" fill="url(#C)"/>
+<circle cx="391.8" cy="48.0" r="15" fill="url(#H)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M157.4 206.5L206.3 233.0"/>
+<circle cx="206.3" cy="233.0" r="27" fill="url(#C)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M258.4 81.2L293.6 118.9"/>
+<path stroke="#a5b3da" stroke-width="7" d="M513.8 283.9L472.0 279.9"/>
+<circle cx="293.6" cy="118.9" r="27" fill="url(#N)"/>
+<circle cx="513.8" cy="283.9" r="27" fill="url(#C)"/>
+<circle cx="538.4" cy="165.4" r="15" fill="url(#H)"/>
+<circle cx="157.4" cy="206.5" r="15" fill="url(#H)"/>
+<circle cx="258.4" cy="81.2" r="15" fill="url(#H)"/>
+<path stroke="#a5b3da" stroke-width="7" d="M459.7 330.8L472.0 279.9"/>
+<circle cx="472.0" cy="279.9" r="27" fill="url(#O)"/>
+<circle cx="459.7" cy="330.8" r="15" fill="url(#H)"/>
+<g font-family="sans-serif" fill="#fff"><text x="34" y="463" font-weight="bold" font-size="33">Trp</text><text x="766" y="462" text-anchor="end" font-size="19" letter-spacing="3">TRYPTOPHAN</text></g></svg>

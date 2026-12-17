@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Detecting Dementia Through Dialogue — Laia Coronas Sala</title>
-<meta name="description" content="Natural-language representations for dementia screening from spontaneous speech">
+<meta name="description" content="Using transcripts to study language patterns and cross-cohort generalization">
 <link rel="canonical" href="https://laiacoronas.github.io/research/dementia-nlp/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Detecting Dementia Through Dialogue — Laia Coronas Sala">
-<meta property="og:description" content="Natural-language representations for dementia screening from spontaneous speech">
+<meta property="og:description" content="Using transcripts to study language patterns and cross-cohort generalization">
 <meta property="og:url" content="https://laiacoronas.github.io/research/dementia-nlp/">
 <meta property="og:image" content="https://laiacoronas.github.io/assets/img/share.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -38,17 +38,18 @@
 <div>
 <div class="eyebrow">2025–2026 · MSc Health Data Science</div>
 <h1>Detecting Dementia Through Dialogue</h1>
-<p class="lead">Natural-language representations for dementia screening from spontaneous speech</p>
-<div class="tags"><span>AI/ML</span><span>NLP</span><span>Clinical AI</span></div></div><a href="/assets/img/heatmap.png"><img class="detail-image" src="/assets/img/heatmap.png" alt="Pitt AUROC heatmaps with full transcripts and with stopwords removed"></a>
+<p class="lead">Using transcripts to study language patterns and cross-cohort generalization</p>
+<div class="tags"><span>AI/ML</span><span>NLP</span><span>Clinical AI</span></div></div><a href="/assets/img/dialogue-workflow.webp"><img class="detail-image" src="/assets/img/dialogue-workflow.webp" alt="Transcript preparation, linguistic representations, classifiers and evaluation"></a>
 </div>
 <div class="detail-layout">
 <div class="detail-main project-story">
-<section><h2 class="section-kicker">Why we started</h2><p>Describing a picture is a familiar task. It also produces measurable patterns in vocabulary, repetition and sentence structure. We wanted to see how much those patterns could tell us about cognitive changes, especially when the recordings came from a different cohort.</p></section>
+<section><h2 class="section-kicker">Why we started</h2><p>Transcripts of picture descriptions contain measurable patterns in vocabulary, repetition and sentence structure. We wanted to see how much those patterns could tell us about cognitive changes, especially when the recordings came from a different cohort.</p></section>
 <section><h2 class="section-kicker">Research question</h2><p>Which representations of a transcript best separate the groups in the study, and which still work when tested on a separate cohort?</p></section>
 <section><h2 class="section-kicker">How we approached it</h2><p>We used 496 samples from DementiaBank’s Pitt corpus for development and 41 from the LU cohort for external validation. We compared handcrafted language features, TF-IDF, Word2Vec and newer embeddings. We also tested how preprocessing and classifier choice changed the results.</p></section>
 <figure><a href="/assets/img/dialogue-workflow.webp"><img src="/assets/img/dialogue-workflow.webp" alt="Workflow from cohort transcripts through text representations, classifiers and validation" loading="lazy"></a><figcaption>Experimental design. MSc presentation, slide 12.</figcaption></figure>
-<section><h2 class="section-kicker">What we found</h2><p>The best mean cross-validation AUROC for full transcripts in Pitt was 0.933. The internal curves show how sensitivity and false positives trade off as the threshold changes.</p></section>
-<figure><a href="/assets/img/dialogue-roc.webp"><img src="/assets/img/dialogue-roc.webp" alt="Confusion matrix and ROC curves for internal evaluation on Pitt" loading="lazy"></a><figcaption>Internal evaluation. MSc presentation, slide 21.</figcaption></figure>
+<section><h2 class="section-kicker">My contribution</h2><p>I prepared and preprocessed the transcripts, compared linguistic representations, and trained and evaluated the models.</p></section>
+<section><h2 class="section-kicker">What we found</h2><p>Cross-validation AUROC: 0.933 ± 0.013. This measures performance within the development cohort.</p></section>
+
 <section><h2 class="section-kicker">What happened on a new cohort</h2><p>Every selected representation performed worse on LU than on the held-out Pitt set. More complex embeddings did not consistently outperform simpler representations. The drop matters for screening research because the development score alone gives an incomplete picture of how the model travels.</p></section>
 <figure><a href="/assets/img/transfer.png"><img src="/assets/img/transfer.png" alt="Performance on cross-validation, held-out Pitt and external LU" loading="lazy"></a><figcaption>Performance at each evaluation stage. MSc presentation, slide 22.</figcaption></figure>
 <figure><a href="/assets/img/change.png"><img src="/assets/img/change.png" alt="AUROC change from held-out Pitt to external LU for five representations" loading="lazy"></a><figcaption>All five representations lost performance in external validation. MSc presentation, slide 22.</figcaption></figure>
@@ -64,7 +65,7 @@
 <footer class="footer">
 <div>
 <div class="footer-name">Laia Coronas Sala</div>
-<p>AI × Medicine × Translational Research</p></div>
+<p>AI Research &amp; Engineering · Translational Medicine</p></div>
 <div class="footer-links"><a href="mailto:laia_coronas@berkeley.edu">laia_coronas@berkeley.edu</a>
 <a href="https://github.com/laiacoronas">GitHub</a>
 <a href="https://www.linkedin.com/in/laia-coronas/">LinkedIn</a>

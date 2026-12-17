@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Non-invasive Hemodynamic Modeling — Laia Coronas Sala</title>
+<title>CardioSpire — Laia Coronas Sala</title>
 <meta name="description" content="Physiological signal processing and exploratory modeling for cardiac-output estimation">
 <link rel="canonical" href="https://laiacoronas.github.io/research/hemodynamics/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Non-invasive Hemodynamic Modeling — Laia Coronas Sala">
+<meta property="og:title" content="CardioSpire — Laia Coronas Sala">
 <meta property="og:description" content="Physiological signal processing and exploratory modeling for cardiac-output estimation">
 <meta property="og:url" content="https://laiacoronas.github.io/research/hemodynamics/">
 <meta property="og:image" content="https://laiacoronas.github.io/assets/img/share.png">
@@ -15,6 +15,7 @@
 <link rel="icon" href="/assets/img/favicon.svg">
 <link rel="stylesheet" href="/assets/css/style.css">
 <script defer src="/assets/js/site.js"></script>
+<script defer src="/assets/js/cardiospire.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -37,7 +38,7 @@
 <div class="detail-hero">
 <div>
 <div class="eyebrow">2026–present · Theranova</div>
-<h1>Non-invasive Hemodynamic Modeling</h1>
+<h1>CardioSpire</h1>
 <p class="lead">Physiological signal processing and exploratory modeling for cardiac-output estimation</p>
 <div class="tags"><span>Signal Processing</span><span>Clinical AI</span><span>Physiology</span></div></div><a href="/assets/img/signals.svg"><img class="detail-image" src="/assets/img/signals.svg" alt="Illustrative waveforms, simulated without patient data"></a>
 </div>
@@ -45,19 +46,40 @@
 <div class="detail-main project-story">
 <section><h2 class="section-kicker">Why we started</h2><p>Physiological waveforms change from beat to beat. They can also be recorded by devices with different clocks. A feature that looks promising on one signal can be hard to interpret if the reference measurement comes from a different moment.</p></section>
 <section><h2 class="section-kicker">Research question</h2><p>How should we clean and align physiological waveforms before comparing their features with reference hemodynamic measurements?</p></section>
-<section><h2 class="section-kicker">How I approached it</h2><p>I built Python workflows to inspect recordings, align their time axes and extract features for comparison across patients. The example below isolates one issue: a fixed delay between two simulated signals.</p></section>
-<figure><a href="/assets/img/hemodynamics-alignment.png"><img src="/assets/img/hemodynamics-alignment.png" alt="Two synthetic signals before and after correcting a fixed time delay" loading="lazy"></a><figcaption>Simulated example. Aligning the time axes makes it easier to compare corresponding peaks.</figcaption></figure>
-<section><h2 class="section-kicker">The tool I built</h2><p>I built an interactive dashboard to move between raw waveforms, derived features and cardiovascular reference measurements. Inspecting those views together helps trace a comparison back to the underlying recordings.</p></section>
+<section><h2 class="section-kicker">My contribution</h2>
+<p>I built the full technical workflow for CardioSpire. I wrote the Python pipeline, processed and synchronized the physiological signals, extracted features, ran clustering and exploratory analyses, and built the dashboard to review signals and derived measurements.</p></section>
+<section id="demo"><h2 class="section-kicker">Try aligning two signals</h2>
+<p>Two sensors can record the same event at different times. Change the time lag to see the peaks drift apart. Apply alignment to bring them back together and compare their peak times.</p>
+<div class="signal-demo">
+<p class="eyebrow">Synthetic data</p>
+<div class="signal-controls">
+<label for="signal-lag">Time lag <output id="lag-value" for="signal-lag">360 ms</output></label>
+<input id="signal-lag" type="range" min="0" max="600" step="20" value="360">
+<label class="align-control"><input id="signal-align" type="checkbox"> Apply alignment</label>
+</div>
+<div class="signal-legend"><span>Reference signal</span><span>Delayed signal</span></div>
+<svg viewBox="0 0 520 190" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">Synthetic physiological waveforms</title><desc id="plot-desc">The selected delay is 360 milliseconds before alignment.</desc>
+<path d="M30 22V154H500 M30 55H500 M30 104H500" class="signal-grid" />
+<text x="30" y="179">0 s</text><text x="472" y="179">4 s</text>
+<path id="signal-reference" class="signal-reference" d="M30 104 Q55 30 80 104 T130 104 T180 104 T230 104 T280 104 T330 104 T380 104 T430 104 T480 104"/>
+<path id="signal-delayed" class="signal-delayed" d="M30 135 Q75 135 105 104 T155 104 T205 104 T255 104 T305 104 T355 104 T405 104 T455 104 T500 104"/>
+</svg>
+<p id="signal-result" aria-live="polite"><strong>Peak timing difference:</strong> 360 ms</p>
+</div>
+<p>Here the delay is known because the signals are simulated. With real recordings, estimating the delay is part of the analysis.</p></section>
+<section><h2 class="section-kicker">Nucleate application</h2><p>I am Team Lead for CardioSpire’s application to Nucleate. The application is pending a decision.</p></section>
 </div>
 <aside>
 <div class="sticky-card">
 <h2 class="section-kicker">Related links</h2><a href="https://theranova.com/">Theranova</a>
+<a href="#demo">Signal alignment demo</a>
 <hr><a href="/research/">← All research</a>
 </div></aside></div></main>
 <footer class="footer">
 <div>
 <div class="footer-name">Laia Coronas Sala</div>
-<p>AI × Medicine × Translational Research</p></div>
+<p>AI Research &amp; Engineering · Translational Medicine</p></div>
 <div class="footer-links"><a href="mailto:laia_coronas@berkeley.edu">laia_coronas@berkeley.edu</a>
 <a href="https://github.com/laiacoronas">GitHub</a>
 <a href="https://www.linkedin.com/in/laia-coronas/">LinkedIn</a>

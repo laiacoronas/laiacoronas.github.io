@@ -42,35 +42,20 @@
 <div class="tags"><span>AI/ML</span><span>Oncology</span><span>Medical Imaging</span></div></div><a href="/assets/img/pipeline.png"><img class="detail-image" src="/assets/img/pipeline.png" alt="Nested cross-validation workflow for the CT models"></a>
 </div>
 <div class="detail-layout">
-<div class="detail-main">
-<section>
-<h2 class="section-kicker">Overview</h2>
-<p>Developed and benchmarked machine-learning pipelines using CT-derived radiomic and clinical biomarkers to predict response to immune checkpoint inhibitors in solid tumors.</p></section>
-<section>
-<h2 class="section-kicker">Clinical / scientific problem</h2>
-<p>Immune checkpoint inhibitors can produce durable responses, but only a subset of patients benefit. Non-invasive imaging biomarkers could help identify response patterns before treatment decisions are made.</p></section>
-<section>
-<h2 class="section-kicker">Research question</h2><blockquote>Can quantitative features extracted from routine CT imaging improve prediction of immunotherapy response in patients with solid tumors?</blockquote></section>
-<section>
-<h2 class="section-kicker">Approach</h2>
-<ol class="approach-list">
-<li>Curated and preprocessed radiomic and clinical features from a retrospective oncology cohort.</li>
-<li>Benchmarked feature-selection and classification strategies, including regularized linear models and nonlinear machine-learning methods.</li>
-<li>Used cross-validation and explainability analyses to evaluate model stability and identify predictive feature patterns.</li>
-<li>Framed the work around generalization limits and the need for external validation in clinical AI.</li></ol></section>
-<section>
-<h2 class="section-kicker">Key findings</h2>
-<p>In nested cross-validation, mean AUC was 0.78 for the radiomics model, 0.76 for clinical variables and 0.80 for the combined model. These are internal estimates for this cohort.</p></section>
-<section>
-<h2 class="section-kicker">My contribution</h2>
-<p>End-to-end ML workflow design, preprocessing, feature selection, model benchmarking, evaluation, interpretation and dissertation writing.</p></section>
-<figure><a href="/assets/img/auc.png"><img src="/assets/img/auc.png" alt="Mean AUC by signature with 95% confidence intervals. Biomedical Engineering thesis, Fig. 11."></a>
-<figcaption>Mean AUC by signature with 95% confidence intervals. Biomedical Engineering thesis, Fig. 11.</figcaption></figure>
-<figure><a href="/assets/img/shap.png"><img src="/assets/img/shap.png" alt="SHAP values for the combined signature. Fig. 17."></a>
-<figcaption>SHAP values for the combined signature. Fig. 17.</figcaption></figure></div>
+<div class="detail-main project-story">
+<section><h2 class="section-kicker">Why we started</h2><p>Immune checkpoint inhibitors can produce durable responses. In the cohort we studied, only some patients responded. At VHIO, we wanted to see whether information already present in CT scans could help distinguish those groups.</p></section>
+<section><h2 class="section-kicker">Research question</h2><p>Do quantitative measurements from CT images add information beyond clinical variables when predicting immunotherapy response in solid tumors?</p></section>
+<section><h2 class="section-kicker">How we approached it</h2><p>We extracted radiomic features from pretreatment CT images. These measurements describe properties such as lesion shape and texture. We compared ways to aggregate features across lesions and trained models on imaging features, clinical variables and both together.</p><p>We used nested cross-validation so that choosing features and tuning the classifier happened separately from estimating performance.</p></section>
+<figure><a href="/assets/img/oncology-workflow.webp"><img src="/assets/img/oncology-workflow.webp" alt="Diagram summarizing the steps in the radiomics study" loading="lazy"></a><figcaption>Study workflow from the Biomedical Engineering thesis, Fig. 6.</figcaption></figure>
+<section><h2 class="section-kicker">What we found</h2><p>The imaging model reached a mean AUC of 0.78, the clinical model 0.76 and the combined model 0.80 in nested cross-validation. AUC measures how well the model ranks responders above nonresponders across decision thresholds. The combined model performed best in this cohort. Its performance on patients from another center remains an open question.</p></section>
+<figure><a href="/assets/img/auc.png"><img src="/assets/img/auc.png" alt="Mean AUC and 95% confidence intervals for the three models" loading="lazy"></a><figcaption>The combined model had the highest mean AUC. Biomedical Engineering thesis, Fig. 11.</figcaption></figure>
+<section><h2 class="section-kicker">What the model used</h2><p>We used SHAP to examine which features drove individual predictions. The plot shows where a feature pushed the model toward a higher or lower prediction across patients.</p></section>
+<figure><a href="/assets/img/shap.png"><img src="/assets/img/shap.png" alt="SHAP summary for five features in the combined model" loading="lazy"></a><figcaption>Feature contributions in the combined model. Biomedical Engineering thesis, Fig. 17.</figcaption></figure>
+</div>
 <aside>
 <div class="sticky-card">
-<h2 class="section-kicker">Related links</h2><a href="https://github.com/laiacoronas/predicting_immunotherapy_response">Code</a>
+<h2 class="section-kicker">Related links</h2><a href="https://github.com/laiacoronas/predicting_immunotherapy_response">Immunotherapy response code</a>
+<a href="https://github.com/laiacoronas/segmentation-and-radiomics">Segmentation and radiomics code</a>
 <a href="/assets/docs/oncology.pdf">Read thesis</a>
 <a href="/assets/docs/oncology.pdf" download>Download PDF</a>
 <hr><a href="/research/">← All research</a>

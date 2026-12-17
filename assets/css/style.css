@@ -281,3 +281,39 @@ figcaption { font-size: 1rem; color:var(--muted); }
 .molecule [hidden] {display:none;}
 .quantum #papers h2 {font-size:2rem; letter-spacing:-.04em;}
 .quantum #simulation {margin-top:38px; padding-top:18px; border-top:1px solid var(--line);}
+
+/* Project narratives and source figures */
+.project-story figure, .detail-hero > figure {
+  margin: 20px 0 32px;
+  min-width: 0;
+}
+.project-story figure {
+  padding: clamp(12px, 2.4vw, 22px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: white;
+}
+.project-story figure img, .detail-hero > figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.project-story figcaption, .detail-hero > figure figcaption {
+  margin-top: 12px;
+}
+.project-story img[src$="uganda.png"] {
+  width: min(180px, 100%);
+  margin-inline: auto;
+}
+.project-story .section-kicker {
+  text-transform: none;
+  letter-spacing: -.02em;
+  font-size: clamp(1.35rem, 2.1vw, 1.8rem);
+  line-height: 1.2;
+}
+.project-story p + p { margin-top: 1em; }
+.project-image img[src$="breastfeeder-render.webp"] { object-fit: cover; }
+.experience-figure {
+  max-width: 360px;
+  margin: 20px 0 0;
+}

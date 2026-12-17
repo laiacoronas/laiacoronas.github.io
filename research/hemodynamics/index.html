@@ -42,29 +42,12 @@
 <div class="tags"><span>Signal Processing</span><span>Clinical AI</span><span>Physiology</span></div></div><a href="/assets/img/signals.svg"><img class="detail-image" src="/assets/img/signals.svg" alt="Illustrative waveforms, simulated without patient data"></a>
 </div>
 <div class="detail-layout">
-<div class="detail-main">
-<section>
-<h2 class="section-kicker">Overview</h2>
-<p>I develop tools to align physiological signals and compare them with reference measurements across patients.</p></section>
-<section>
-<h2 class="section-kicker">Clinical / scientific problem</h2>
-<p>Hemodynamic monitoring often requires invasive or costly technologies. Physiological signals collected non-invasively may contain useful information, but their relationship with reference measurements is confounded by respiratory, temporal and patient-specific effects.</p></section>
-<section>
-<h2 class="section-kicker">Research question</h2><blockquote>What reproducible signal-processing and validation strategies are needed to test whether non-invasive oscillatory signals can contribute to hemodynamic estimation?</blockquote></section>
-<section>
-<h2 class="section-kicker">Approach</h2>
-<ol class="approach-list">
-<li>Preprocess and synchronize physiological time series.</li>
-<li>Study how feature extraction and alignment affect comparisons across patients.</li></ol></section>
-<section>
-<h2 class="section-kicker">Software &amp; analytical tools</h2>
-<p>I built an interactive Python dashboard from scratch to review raw signals, derived features and cardiovascular outcomes. Patient data and internal results remain confidential.</p></section>
-<section>
-<h2 class="section-kicker">My contribution</h2>
-<p>Signal preprocessing, exploratory statistics, validation design, visualization and internal analytical tooling.</p></section>
-<section>
-<h2 class="section-kicker">Illustration</h2>
-<p>The waveforms above are conceptual and contain no clinical data.</p></section>
+<div class="detail-main project-story">
+<section><h2 class="section-kicker">Why we started</h2><p>Physiological waveforms change from beat to beat. They can also be recorded by devices with different clocks. A feature that looks promising on one signal can be hard to interpret if the reference measurement comes from a different moment.</p></section>
+<section><h2 class="section-kicker">Research question</h2><p>How should we clean and align physiological waveforms before comparing their features with reference hemodynamic measurements?</p></section>
+<section><h2 class="section-kicker">How I approached it</h2><p>I built Python workflows to inspect recordings, align their time axes and extract features for comparison across patients. The example below isolates one issue: a fixed delay between two simulated signals.</p></section>
+<figure><a href="/assets/img/hemodynamics-alignment.png"><img src="/assets/img/hemodynamics-alignment.png" alt="Two synthetic signals before and after correcting a fixed time delay" loading="lazy"></a><figcaption>Simulated example. Aligning the time axes makes it easier to compare corresponding peaks.</figcaption></figure>
+<section><h2 class="section-kicker">The tool I built</h2><p>I built an interactive dashboard to move between raw waveforms, derived features and cardiovascular reference measurements. Inspecting those views together helps trace a comparison back to the underlying recordings.</p></section>
 </div>
 <aside>
 <div class="sticky-card">
